@@ -10,4 +10,4 @@ Main page
 Level 1,2,3
 - Add a button which act like a counter
 - Add a display which show the number
-- Once the number reaches 0, a message will be display saying "You have won"
+- Once the number reaches 0, a message will be dis
